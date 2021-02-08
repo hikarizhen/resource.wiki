@@ -1,0 +1,4 @@
+
+** Javaのパッケージ名の命名
+
+https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html
